@@ -2,7 +2,7 @@
 
 Submitter: David Balsa <davidbp87@gmail.com>
 Date: 24 December 2026
-Repository: https://github.com/davidbp87-droid/erdos-1184-fnk-exact-values (to be confirmed on publication)
+Repository: https://github.com/davidbp87-droid/erdos-1184-fnk-exact-values
 
 ## Claim
 
